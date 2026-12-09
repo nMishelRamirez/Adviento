@@ -38,7 +38,7 @@ export default function WelcomeScreen({ onEnter }: Props) {
           </h1>
 
           <p className="mt-9 max-w-[470px] font-serif text-[1.1rem] leading-[1.75] text-welcome-muted sm:text-[1.2rem]">
-            Hace siete años coincidimos en el catecismo, te miré sin saber lo que sucedería despues. Desde entonces hemos sumado a la playa, a Baños y mil momentos sencillos, hemos escrito nuestra historia. Esta Navidad te regalo un recuerdo, una sonrisa y un poquito de mi corazón cada día. Cada casilla guarda un pedacito de nosotros. No es un regalo perfecto, pero es hecho con mucho amor.
+            Hace siete años coincidimos en el catecismo, te miré sin saber lo que sucedería despues. Desde entonces hemos sumado viajes a la playa, a Baños y mil momentos sencillos, hemos escrito nuestra historia. Esta Navidad te regalo un recuerdo, una sonrisa y un poquito de mi corazón cada día. Cada casilla guarda un pedacito de nosotros. No es un regalo perfecto, pero es hecho con mucho amor.
           </p>
 
           <p className="mt-5 font-serif text-2xl italic text-welcome-red/85 sm:text-3xl">Con todo mi amor, Mishel</p>

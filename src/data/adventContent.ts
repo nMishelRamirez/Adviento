@@ -49,6 +49,7 @@ export interface DayContent {
   photoCaption?: string;
   photo?: string;
   video?: string;
+  audio?: string;
   coupon?: Coupon;
   game?: GameContent;
   secret?: string;
@@ -132,7 +133,7 @@ export const DAY_CONTENTS: DayContent[] = [
     photoCaption: 'Foto juntos en la playa.',
   },
   {
-    day: 5,
+    day: 7,
     type: 'coupon',
     accent: 'navidad',
     title: 'Cupón: Cita a tu elección',
@@ -154,7 +155,7 @@ export const DAY_CONTENTS: DayContent[] = [
       'A veces pienso en todo lo que has tenido que superar y en la fuerza que has demostrado incluso cuando las cosas no han sido fáciles. Y solo quiero recordarte que estoy orgullosa de ti, que creo en ti y que nunca olvides lo valioso que eres. Hace siete años comenzó nuestra historia y hoy, después de tantos momentos, sigo sintiendo la misma certeza: quiero seguir caminando a tu lado, celebrando tus logros, sosteniéndote en los días difíciles y recordándote que siempre hay motivos para volver a empezar. No te rindas, amor, todavía nos quedan muchos sueños por cumplir juntos. ❤️',
   },
   {
-    day: 7,
+    day: 5,
     type: 'game',
     accent: 'catecismo',
     title: 'Quiz: ¿Cuánto me conoces?',
@@ -204,11 +205,11 @@ export const DAY_CONTENTS: DayContent[] = [
   {
     day: 9,
     type: 'audio',
+    audio: '/audio_dia9.mp3',
     accent: 'navidad',
     title: 'Una voz para ti',
-    message:
-      'Cierra los ojos y escucha. Hay algo que quiero decirte con mi voz, no con letras. Sube aquí un audio que grabe para ti.',
-    photoCaption: 'Sube tu audio (graba una nota de voz romántica).',
+    message: 'Cierra los ojos y escucha. Hay algo que quiero decirte con mi voz, no con letras.',
+    photoCaption: 'Escucha este mensaje que prepar\u00e9 para ti.',
   },
   {
     day: 10,
@@ -314,10 +315,11 @@ export const DAY_CONTENTS: DayContent[] = [
   {
     day: 19,
     type: 'audio',
+    audio: '/audio_dia19.mp3',
     accent: 'navidad',
     title: 'Otra nota de voz',
-    message: 'Una canción, un "te amo", una risa grabada. Lo que quieras poner aquí, lo escucharé mil veces.',
-    photoCaption: 'Sube otra nota de voz o canción dedicada.',
+    message: 'Una canci\u00f3n, un te amo o una risa grabada: un peque\u00f1o recuerdo para escuchar cuando quieras.',
+    photoCaption: 'Un audio especial para ti.',
   },
   {
     day: 20,

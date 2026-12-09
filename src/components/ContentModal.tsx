@@ -156,9 +156,16 @@ function AudioBody({ day }: { day: DayContent }) {
           <Mic className="h-7 w-7 text-christmas-gold-400" />
         </div>
         <p className="max-w-xs text-xs leading-relaxed text-christmas-cream/50">{day.photoCaption}</p>
-        <p className="rounded-full bg-christmas-gold-500/10 px-3 py-1 text-[10px] uppercase tracking-widest text-christmas-gold-400/70">
-          Espacio para tu audio
-        </p>
+        {day.audio ? (
+          <audio controls preload="metadata" className="w-full max-w-sm" aria-label={day.title}>
+            <source src={day.audio} type="audio/mpeg" />
+            Tu navegador no puede reproducir este audio.
+          </audio>
+        ) : (
+          <p className="rounded-full bg-christmas-gold-500/10 px-3 py-1 text-[10px] uppercase tracking-widest text-christmas-gold-400/70">
+            Audio no disponible
+          </p>
+        )}
       </div>
       <p className="font-serif text-base leading-relaxed text-christmas-cream/85">{day.message}</p>
     </div>
