@@ -11,11 +11,12 @@ export function todayAdventInfo() {
   const dayOfMonth = userToday.getDate();
   const isAdventSeason =
     userToday.getFullYear() === ADV_YEAR && userToday.getMonth() === ADV_MONTH && dayOfMonth >= 1 && dayOfMonth <= 24;
-  return { isAdventSeason, currentDay: isAdventSeason ? dayOfMonth : 0, today: userToday };
+  const hasAdventEnded = userToday >= new Date(ADV_YEAR, ADV_MONTH, 25);
+  return { isAdventSeason, currentDay: isAdventSeason ? dayOfMonth : 0, hasAdventEnded, today: userToday };
 }
 
 export function useAdventState() {
-  const { isAdventSeason, currentDay } = todayAdventInfo();
+  const { isAdventSeason, currentDay, hasAdventEnded } = todayAdventInfo();
   const [opened, setOpened] = useState<Set<number>>(() => {
     try {
       const raw = localStorage.getItem(OPENED_KEY);
@@ -36,8 +37,8 @@ export function useAdventState() {
   }, [opened]);
 
   const isUnlocked = useCallback(
-    (day: number) => isAdventSeason && day <= currentDay,
-    [isAdventSeason, currentDay],
+    (day: number) => hasAdventEnded || (isAdventSeason && day <= currentDay),
+    [hasAdventEnded, isAdventSeason, currentDay],
   );
 
   const openDay = useCallback((day: number) => {
